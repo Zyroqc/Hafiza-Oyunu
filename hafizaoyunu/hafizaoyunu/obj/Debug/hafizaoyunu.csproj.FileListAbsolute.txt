@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\bin\Debug\hafizaoyunu.exe.config
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\bin\Debug\hafizaoyunu.exe
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\bin\Debug\hafizaoyunu.pdb
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.Form1.resources
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.Properties.Resources.resources
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.exe
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.pdb
+C:\Users\Administrator\Desktop\c#\hafizaoyunu\hafizaoyunu\obj\Debug\hafizaoyunu.Form2.resources

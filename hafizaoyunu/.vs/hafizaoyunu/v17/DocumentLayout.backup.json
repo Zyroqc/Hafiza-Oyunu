@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|solutionrelative:hafizaoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|c:\\users\\administrator\\desktop\\c#\\hafizaoyunu\\hafizaoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|solutionrelative:hafizaoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|solutionrelative:hafizaoyunu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|solutionrelative:hafizaoyunu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\oyun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DFC225A-2BF2-4185-ACC5-57923CAEF9B9}|hafizaoyunu\\hafizaoyunu.csproj|solutionrelative:hafizaoyunu\\oyun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Oyun.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Oyun.cs",
+              "RelativeDocumentMoniker": "hafizaoyunu\\Oyun.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Oyun.cs",
+              "RelativeToolTip": "hafizaoyunu\\Oyun.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T07:43:41.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form2.cs",
+              "RelativeDocumentMoniker": "hafizaoyunu\\Form2.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form2.cs",
+              "RelativeToolTip": "hafizaoyunu\\Form2.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T09:40:15.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form2.cs",
+              "RelativeDocumentMoniker": "hafizaoyunu\\Form2.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "hafizaoyunu\\Form2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T09:40:08.251Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form1.cs",
+              "RelativeDocumentMoniker": "hafizaoyunu\\Form1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form1.cs",
+              "RelativeToolTip": "hafizaoyunu\\Form1.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAGMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:28:15.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form1.cs",
+              "RelativeDocumentMoniker": "hafizaoyunu\\Form1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\hafizaoyunu\\hafizaoyunu\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "hafizaoyunu\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:27:32.022Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
